@@ -4,8 +4,12 @@ Asignatura: Introducción a la programación
 
 Estudiante: Rafaella Palacios
 
-### Primer comando
+### Configuración Básica 
 
-### Segundo comando 
+### 1. Primer commit
 
-### tercer comando
+1.1. 
+
+### 2. Segundo commit
+
+### 3. Tercer commit
